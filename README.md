@@ -1,4 +1,4 @@
-# soil-device
+# Template CPython ESP device
 
 Шаблонный проект для ESP на `CPython`.
 
